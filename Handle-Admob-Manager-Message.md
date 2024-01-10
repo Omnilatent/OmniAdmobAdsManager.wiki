@@ -1,4 +1,4 @@
-### HandleAdmobManagerMessage.cs for Admob Manager 1.7.0 - 1.8.0 and Admob SDK 8.x.
+### For Admob Manager 1.7.0 - 1.8.0
 ```
 using GoogleMobileAds.Api;
 using System;
@@ -106,7 +106,7 @@ namespace Omnilatent.AdMob
 }
 ```
 
-### HandleAdmobManagerMessage.cs for Admob Manager 1.9.0+ and Admob SDK 8.x.
+### For Admob Manager 1.9.0+
 ```
 using GoogleMobileAds.Api;
 using System;
