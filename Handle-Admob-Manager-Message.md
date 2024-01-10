@@ -488,7 +488,7 @@ namespace Omnilatent.AdMob
 }
 ```
 
-### Tracking Event Class:
+### Tracking Event Class
 
 ```
 using System.Diagnostics;
